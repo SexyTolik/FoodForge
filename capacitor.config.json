@@ -1,0 +1,15 @@
+{
+  "appId": "ru.foodforge.app",
+  "appName": "Food Forge",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "style": "LIGHT"
+    }
+  }
+}

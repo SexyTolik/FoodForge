@@ -1,0 +1,19 @@
+{
+  "name": "food-forge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "android:sync": "node scripts/prepare-web.mjs && cap sync android",
+    "android:release": "npm run android:sync && powershell.exe -NoProfile -File scripts/android-release.ps1"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/app": "9.0.2",
+    "@capacitor/core": "9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.0"
+  },
+  "version": "1.0.0"
+}

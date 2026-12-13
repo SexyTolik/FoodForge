@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Food Forge</string>
+    <string name="title_activity_main">Food Forge</string>
+    <string name="package_name">ru.foodforge.app</string>
+    <string name="custom_url_scheme">ru.foodforge.app</string>
+</resources>

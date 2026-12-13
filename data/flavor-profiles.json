@@ -1,0 +1,86 @@
+[
+  {
+    "id": "hot",
+    "name": "Острый томатный",
+    "suffix": "в остром соусе",
+    "heat": 2,
+    "ingredients": { "paste": 20, "garlic": 4, "chili": 0.6 }
+  },
+  {
+    "id": "asia",
+    "name": "Азиатский",
+    "suffix": "по-азиатски",
+    "heat": 1,
+    "ingredients": { "soy": 12, "ginger": 2, "garlic": 4 }
+  },
+  {
+    "id": "india",
+    "name": "Индийский",
+    "suffix": "с карри",
+    "heat": 1,
+    "ingredients": { "curry": 2, "turmeric": 1, "garlic": 4 }
+  },
+  {
+    "id": "mex",
+    "name": "Мексиканский",
+    "suffix": "по-мексикански",
+    "heat": 3,
+    "ingredients": { "chili": 1, "paprika": 2, "tomato": 90, "cumin": 1 }
+  },
+  {
+    "id": "cream",
+    "name": "Сливочный",
+    "suffix": "в сырном соусе",
+    "heat": 0,
+    "ingredients": { "milk": 60, "cheese": 30 }
+  },
+  {
+    "id": "east",
+    "name": "Восточный",
+    "suffix": "с зирой",
+    "heat": 0,
+    "ingredients": { "cumin": 1, "coriander": 1, "garlic": 4 }
+  },
+  {
+    "id": "smoke",
+    "name": "Копчёный",
+    "suffix": "с паприкой",
+    "heat": 1,
+    "ingredients": { "smoked": 2, "pepper": 0.4 }
+  },
+  {
+    "id": "home",
+    "name": "Домашний",
+    "suffix": "по-домашнему",
+    "heat": 0,
+    "ingredients": { "onion": 35, "garlic": 4, "pepper": 0.3 }
+  },
+  {
+    "id": "mustard",
+    "name": "Горчичный",
+    "suffix": "с горчицей",
+    "heat": 1,
+    "ingredients": { "mustard": 12, "garlic": 4, "oil": 5 }
+  },
+  {
+    "id": "med",
+    "name": "Средиземноморский",
+    "suffix": "с томатами",
+    "heat": 0,
+    "ingredients": { "tomato": 100, "garlic": 4, "herbs": 1 }
+  },
+  {
+    "id": "cheese",
+    "name": "Острый сырный",
+    "suffix": "с сыром и чили",
+    "heat": 2,
+    "ingredients": { "cheese": 30, "garlic": 4, "chili": 0.6 }
+  },
+  {
+    "id": "sour",
+    "name": "Кисло-сладкий",
+    "suffix": "в кисло-сладком соусе",
+    "heat": 0,
+    "ingredients": { "sugar": 6, "vinegar": 4, "soy": 10 }
+  }
+]

@@ -1,0 +1,232 @@
+{
+  "potato": {
+    "date": "2026-12-11",
+    "per": 1000,
+    "rates": {
+      "magnit": 47,
+      "five": 48,
+      "monetka": 50,
+      "chizhik": 49
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/kartofel/kartofel"
+  },
+  "tomato": {
+    "date": "2026-11-24",
+    "per": 1000,
+    "rates": {
+      "magnit": 230,
+      "five": 210,
+      "monetka": 230,
+      "chizhik": 189
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/pomidory/pomidoryi"
+  },
+  "buck": {
+    "date": "2026-12-13",
+    "per": 800,
+    "rates": {
+      "magnit": 95,
+      "five": 100
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/krupy/grechnevaya-krupa-passim-800-g"
+  },
+  "cabbage": {
+    "date": "2026-11-24",
+    "per": 1000,
+    "rates": {
+      "magnit": 73,
+      "five": 39,
+      "monetka": 40,
+      "chizhik": 29
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/kapusta/kapusta"
+  },
+  "cucumber": {
+    "date": "2026-12-05",
+    "per": 1000,
+    "rates": {
+      "magnit": 303,
+      "monetka": 160,
+      "chizhik": 139
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/ogurcy/ogurtsyi"
+  },
+  "bell": {
+    "date": "2026-12-12",
+    "per": 1000,
+    "rates": {
+      "magnit": 300,
+      "five": 300,
+      "monetka": 350,
+      "chizhik": 299
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/perec/perets"
+  },
+  "onion": {
+    "date": "2026-11-21",
+    "per": 1000,
+    "rates": {
+      "magnit": 44,
+      "five": 42,
+      "monetka": 45,
+      "chizhik": 39
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/luk/luk"
+  },
+  "carrot": {
+    "date": "2026-11-21",
+    "per": 1000,
+    "rates": {
+      "magnit": 75,
+      "five": 40,
+      "monetka": 75,
+      "chizhik": 29
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/ovoshchi/morkov/morkov"
+  },
+  "banana": {
+    "date": "2026-12-13",
+    "per": 1000,
+    "rates": {
+      "magnit": 116,
+      "five": 150
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/frukty/banany/bananyi"
+  },
+  "apple": {
+    "date": "2026-12-13",
+    "per": 1000,
+    "rates": {
+      "magnit": 69.9,
+      "five": 77
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/frukty/yabloki/yabloki"
+  },
+  "pear": {
+    "date": "2026-12-13",
+    "per": 1000,
+    "rates": {
+      "magnit": 270,
+      "five": 300
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/frukty/grushi/grushi-konferens"
+  },
+  "orange": {
+    "date": "2026-12-13",
+    "per": 1000,
+    "rates": {
+      "magnit": 187,
+      "five": 173
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/frukty/mandariny/mandarinyi"
+  },
+  "milk": {
+    "date": "2026-12-01",
+    "per": 930,
+    "rates": {
+      "magnit": 83,
+      "five": 87,
+      "monetka": 85
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/molochka/moloko/moloko-zolotyie-luga-0-93-l"
+  },
+  "curd": {
+    "date": "2026-12-13",
+    "per": 180,
+    "rates": {
+      "magnit": 96
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/molochka/tvorog/tvorog-savushkin-180-g"
+  },
+  "rice": {
+    "date": "2026-11-17",
+    "per": 800,
+    "rates": {
+      "magnit": 124,
+      "five": 135,
+      "monetka": 130
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/krupy/ris-uvelka-800-g"
+  },
+  "oil": {
+    "date": "2026-11-25",
+    "per": 1000,
+    "rates": {
+      "magnit": 161,
+      "five": 146,
+      "monetka": 150,
+      "chizhik": 139
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/maslo-podsolnechnoe/maslo-podsolnechnoe-oleyna-1-l"
+  },
+  "pasta": {
+    "date": "2026-11-24",
+    "per": 450,
+    "rates": {
+      "magnit": 59,
+      "five": 67
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/makarony/makaronyi-makfa-450-g"
+  },
+  "flour": {
+    "date": "2026-11-24",
+    "per": 1000,
+    "rates": {
+      "magnit": 52
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/muka-smesi-dlya-vypechki/muka-uvelka-1-kg"
+  },
+  "sugar": {
+    "date": "2026-11-17",
+    "per": 1000,
+    "rates": {
+      "five": 126
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/muka-smesi-dlya-vypechki/sahar-russkiy-sahar-1-kg"
+  },
+  "egg": {
+    "date": "2026-11-06",
+    "per": 10,
+    "rates": {
+      "five": 116
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/molochka/yayca/yaytsa-s1-russkoe-10-sht"
+  },
+  "yogurt": {
+    "date": "2026-11-24",
+    "per": 140,
+    "rates": {
+      "magnit": 62,
+      "five": 63,
+      "monetka": 63
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/molochka/yogurt/yogurt-teos-140-g"
+  },
+  "kefir": {
+    "date": "2026-12-13",
+    "per": 900,
+    "rates": {
+      "monetka": 90,
+      "five": 90
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/molochka/kislomolochka/kefir-pershino-0-9-l"
+  },
+  "bread": {
+    "date": "2026-12-13",
+    "per": 300,
+    "rates": {
+      "five": 55,
+      "monetka": 55,
+      "magnit": 62
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/hleb/hleb-pshenichnyiy-smak-300-g"
+  },
+  "oats": {
+    "date": "2026-11-25",
+    "per": 500,
+    "rates": {
+      "magnit": 74
+    },
+    "url": "https://tumen.shopoclick.ru/items/produkty/bakaleya/hlopya-myusli-kashi/hlopya-gerkules-500-g"
+  }
+}

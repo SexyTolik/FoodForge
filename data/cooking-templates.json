@@ -1,0 +1,732 @@
+[
+  {
+    "id": "pilaf",
+    "base": { "rice": 90 },
+    "proteins": { "thigh": 180, "chicken": 180 },
+    "vegetables": [
+      { "carrot": 80, "onion": 35 },
+      { "carrot": 60, "bell": 75 }
+    ],
+    "profiles": ["east", "home", "smoke", "india"],
+    "method": "multi",
+    "equipment": ["multi"],
+    "dishes": 1,
+    "active": 12,
+    "total": 44,
+    "photo": 0,
+    "title": "Плов с курицей",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Промойте рис. Нарежьте овощи соломкой, курицу отдельно кубиками по 2 см.",
+      "На режиме «Жарка» прогрейте масло. Подрумяньте курицу с овощами 7 минут, добавьте {sauce}.",
+      "Распределите рис сверху. Влейте {water} мл горячей воды и готовьте на режиме «Крупа» около 30 минут. Проверьте готовность и перемешайте."
+    ],
+    "water": 185,
+    "names": {
+      "east": "Домашний плов с курицей",
+      "india": "Плов с курицей и карри",
+      "smoke": "Плов с курицей и паприкой"
+    }
+  },
+  {
+    "id": "penne",
+    "base": { "pasta": 100 },
+    "proteins": { "mince": 160 },
+    "vegetables": [
+      { "onion": 40, "carrot": 50 },
+      { "bell": 75, "onion": 30 }
+    ],
+    "profiles": ["hot", "med", "mex", "smoke", "home", "cheese"],
+    "method": "boil",
+    "equipment": ["pot", "pan"],
+    "dishes": 2,
+    "active": 17,
+    "total": 29,
+    "photo": 1,
+    "title": "Паста с фаршем",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Вскипятите воду и отварите макароны по инструкции. Оставьте полстакана отвара, остальное слейте.",
+      "Измельчите овощи и обжарьте в масле 4 минуты. Добавьте фарш и готовьте около 10 минут, разбивая комочки лопаткой.",
+      "Добавьте {sauce} и немного отвара. Если среди добавок есть сыр, оставьте его на конец. Прогрейте соус 4 минуты. Вмешайте макароны и посыпьте тёртым сыром при наличии."
+    ],
+    "names": {
+      "hot": "Острая паста с фаршем",
+      "smoke": "Паста с фаршем и паприкой",
+      "med": "Паста с фаршем и томатами",
+      "cheese": "Паста с фаршем, сыром и чили"
+    }
+  },
+  {
+    "id": "roast",
+    "base": { "potato": 260 },
+    "proteins": { "drum": 250, "thigh": 200, "chicken": 200 },
+    "vegetables": [
+      { "carrot": 80, "onion": 30 },
+      { "zucchini": 120, "bell": 70 }
+    ],
+    "profiles": ["smoke", "mustard", "east", "home", "hot"],
+    "method": "bake",
+    "equipment": ["oven"],
+    "dishes": 1,
+    "active": 10,
+    "total": 49,
+    "photo": 2,
+    "title": "Курица с картофелем",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Разогрейте духовку до 210 °C. Нарежьте картофель тонкими дольками, остальные овощи крупными кусочками.",
+      "Смешайте масло и добавки ({sauce}). Натрите курицу и овощи, разложите одним слоем на противне.",
+      "Запекайте примерно 35–40 минут. Проверьте мягкость картофеля и температуру курицы в самой толстой части у кости."
+    ],
+    "names": {
+      "smoke": "Запечённая курица с картофелем",
+      "east": "Курица с картофелем и зирой",
+      "mustard": "Курица с картофелем и горчицей"
+    }
+  },
+  {
+    "id": "buck",
+    "base": { "buck": 90 },
+    "proteins": { "chicken": 180, "thigh": 180, "mince": 170 },
+    "vegetables": [
+      { "carrot": 70, "onion": 40 },
+      { "mushroom": 90, "onion": 40 }
+    ],
+    "profiles": ["home", "east", "smoke", "hot"],
+    "method": "stew",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 13,
+    "total": 36,
+    "photo": 3,
+    "title": "Гречка {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Промойте гречку, нарежьте овощи и подготовьте мясо небольшими кусочками.",
+      "Прогрейте масло в кастрюле с толстым дном. Обжарьте мясо с овощами 8 минут, добавьте {sauce}.",
+      "Всыпьте гречку и влейте {water} мл воды. Накройте и томите на тихом огне около 20 минут до мягкости крупы. Дайте постоять 3 минуты."
+    ],
+    "water": 200,
+    "names": {
+      "home": "Гречка {with} по-домашнему",
+      "east": "Гречка {with} и зирой",
+      "smoke": "Гречка {with} и паприкой"
+    }
+  },
+  {
+    "id": "beansRice",
+    "base": { "rice": 85 },
+    "proteins": { "bean": 120 },
+    "vegetables": [
+      { "corn": 85, "bell": 75 },
+      { "carrot": 70, "onion": 40 }
+    ],
+    "profiles": ["mex", "hot", "smoke", "med"],
+    "method": "stew",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 10,
+    "total": 32,
+    "photo": 4,
+    "title": "Рис с фасолью",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Промойте рис и слейте заливку из консервов. Нарежьте свежие овощи, обжарьте 4 минуты в масле.",
+      "Добавьте {sauce}, рис и {water} мл воды. Готовьте под крышкой на слабом огне 17 минут.",
+      "Добавьте фасоль и другие консервы, перемешайте. Прогрейте до горячей середины ещё 4 минуты."
+    ],
+    "water": 170,
+    "names": {
+      "mex": "Рис с фасолью и чили",
+      "smoke": "Рис с фасолью и паприкой",
+      "med": "Рис с фасолью и томатами"
+    }
+  },
+  {
+    "id": "bulgur",
+    "base": { "bulgur": 85 },
+    "proteins": { "chick": 120, "bean": 120, "pea": 120 },
+    "vegetables": [
+      { "zucchini": 100, "bell": 75 },
+      { "carrot": 60, "onion": 40 }
+    ],
+    "profiles": ["india", "med", "east", "smoke", "home", "mex", "hot"],
+    "method": "multi",
+    "equipment": ["multi"],
+    "dishes": 1,
+    "active": 9,
+    "total": 32,
+    "photo": 5,
+    "title": "Булгур {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нарежьте овощи кубиками и обжарьте на масле в чаше 5 минут. Слейте жидкость из банки.",
+      "Вмешайте {sauce} и булгур. Влейте {water} мл воды. Включите режим «Крупа» на 20 минут.",
+      "За 5 минут до конца добавьте бобовые. Перемешайте и проверьте, что крупа мягкая, а бобовые полностью прогрелись."
+    ],
+    "water": 185,
+    "names": {
+      "india": "Пряный булгур {with}",
+      "east": "Булгур {with} и зирой",
+      "smoke": "Булгур {with} и паприкой",
+      "med": "Булгур {with} и томатами"
+    }
+  },
+  {
+    "id": "cous",
+    "base": { "cous": 85 },
+    "proteins": { "chick": 120, "bean": 120, "pea": 120, "tuna": 130 },
+    "vegetables": [
+      { "bell": 75, "zucchini": 100 },
+      { "carrot": 60, "onion": 35 }
+    ],
+    "profiles": ["east", "med", "home", "india", "smoke", "hot"],
+    "method": "stew",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 9,
+    "total": 18,
+    "photo": 6,
+    "title": "Кускус {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нарежьте овощи мелким кубиком и обжарьте на масле 5 минут. Слейте заливку из банки.",
+      "Добавьте содержимое банки, {sauce} и {water} мл воды, доведите до кипения.",
+      "Всыпьте кускус, снимите с огня и плотно накройте. Через 5 минут разрыхлите вилкой."
+    ],
+    "water": 105,
+    "names": {
+      "india": "Кускус {with} и карри",
+      "east": "Кускус {with} и зирой",
+      "smoke": "Кускус {with} и паприкой",
+      "med": "Кускус {with} и томатами"
+    }
+  },
+  {
+    "id": "stew",
+    "base": { "potato": 250 },
+    "proteins": { "mince": 180, "thigh": 180, "bean": 160 },
+    "vegetables": [
+      { "carrot": 70, "onion": 30 },
+      { "cabbage": 120, "carrot": 60 }
+    ],
+    "profiles": ["home", "smoke", "east", "hot", "mex"],
+    "method": "stew",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 14,
+    "total": 37,
+    "photo": 7,
+    "title": "Рагу {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нарежьте картофель и овощи мелкими кубиками. Разогрейте масло, обжарьте овощи без картофеля 4 минуты.",
+      "Мясо, если используете, нарежьте или разомните и обжарьте с овощами ещё 7 минут. Вмешайте {sauce}.",
+      "Положите картофель, добавьте {water} мл воды и тушите под крышкой 20 минут. Консервированную фасоль без жидкости добавляйте за 5 минут до готовности."
+    ],
+    "water": 180,
+    "names": { "east": "Рагу {with} и зирой", "smoke": "Рагу {with} и паприкой" }
+  },
+  {
+    "id": "lentil",
+    "base": { "potato": 160 },
+    "proteins": { "lentil": 90 },
+    "vegetables": [
+      { "carrot": 70, "onion": 40 },
+      { "zucchini": 100, "bell": 70 },
+      { "onion": 35, "cabbage": 80 }
+    ],
+    "profiles": ["india", "east", "hot", "med", "smoke", "home"],
+    "method": "boil",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 11,
+    "total": 33,
+    "photo": 8,
+    "title": "Суп с чечевицей",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Промойте чечевицу, овощи и картофель нарежьте мелкими кубиками.",
+      "Обжарьте овощи без картофеля на масле 4 минуты, вмешайте {sauce}. Через минуту влейте {water} мл воды.",
+      "Добавьте картофель и чечевицу. Варите на слабом огне 20–25 минут, помешивая до мягкости. Разомните часть картофеля для густоты."
+    ],
+    "water": 400,
+    "names": {
+      "india": "Суп с чечевицей и карри",
+      "east": "Суп с чечевицей и зирой",
+      "smoke": "Суп с чечевицей и паприкой",
+      "med": "Суп с чечевицей и томатами"
+    }
+  },
+  {
+    "id": "cheesePasta",
+    "base": { "pasta": 100 },
+    "proteins": { "egg": 2 },
+    "vegetables": [{ "onion": 30 }, { "bell": 60 }],
+    "profiles": ["cheese", "cream"],
+    "method": "fry",
+    "equipment": ["pot", "pan"],
+    "dishes": 2,
+    "active": 12,
+    "total": 23,
+    "photo": 9,
+    "title": "Макароны с яйцом",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Сварите макароны по инструкции и слейте воду. Натрите сыр. Взбейте яйца с добавками ({sauce}).",
+      "Мелко нарежьте овощи, обжарьте в масле 4 минуты, перемешайте с пастой.",
+      "Влейте яичную смесь. Постоянно мешайте на слабом огне до полного схватывания яйца и расплавления сыра."
+    ],
+    "names": { "cream": "Макароны с яйцом и сыром", "cheese": "Паста с яйцом, сыром и чили" }
+  },
+  {
+    "id": "eggRice",
+    "base": { "rice": 85 },
+    "proteins": { "egg": 2 },
+    "vegetables": [
+      { "carrot": 60, "pea": 80 },
+      { "bell": 75, "corn": 80 }
+    ],
+    "profiles": ["asia", "sour", "smoke", "hot", "home"],
+    "method": "fry",
+    "equipment": ["pot", "pan"],
+    "dishes": 2,
+    "active": 14,
+    "total": 33,
+    "photo": 10,
+    "title": "Рис с яйцом",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Промойте рис, залейте {water} мл воды и варите под крышкой около 18 минут. Разрыхлите вилкой.",
+      "Мелко нарежьте овощи, слейте заливку консервов. Обжарьте всё в масле 4 минуты. Сдвиньте вбок, вбейте яйца и мешайте, пока они не схватятся.",
+      "Смешайте с горячим рисом, добавьте {sauce}. Обжарьте вместе ещё 3 минуты."
+    ],
+    "water": 175,
+    "names": { "asia": "Жареный рис с овощами", "smoke": "Рис с яйцом и паприкой" }
+  },
+  {
+    "id": "hash",
+    "base": { "potato": 250 },
+    "proteins": { "egg": 2 },
+    "vegetables": [{ "onion": 35 }, { "bell": 75 }],
+    "profiles": ["hot", "home", "smoke", "cheese", "med"],
+    "method": "fry",
+    "equipment": ["pan"],
+    "dishes": 1,
+    "active": 14,
+    "total": 28,
+    "photo": 11,
+    "title": "Картофель с яйцами",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нарежьте картофель мелкими кубиками, обсушите и обжаривайте в масле 12 минут, помешивая.",
+      "Добавьте нарезанные овощи и добавки ({sauce}), оставив сыр, если он есть, на конец. Готовьте под крышкой 6 минут до мягкости.",
+      "Вбейте яйца, посыпьте тёртым сыром при наличии и накройте. Доведите белки и желтки до полного схватывания."
+    ],
+    "names": {
+      "hot": "Острый картофель с яйцами",
+      "smoke": "Картофель с яйцами и паприкой",
+      "med": "Картофель с яйцами и томатами",
+      "cheese": "Картофель с яйцами и чили"
+    }
+  },
+  {
+    "id": "soup",
+    "base": { "pasta": 65 },
+    "proteins": { "chicken": 165, "thigh": 165 },
+    "vegetables": [{ "carrot": 60, "onion": 30 }],
+    "profiles": ["home", "med", "east"],
+    "method": "boil",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 12,
+    "total": 34,
+    "photo": 12,
+    "title": "Куриный суп",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": {},
+    "storage": "standard",
+    "steps": [
+      "Курицу нарежьте мелкими кусочками, залейте {water} мл воды и доведите до кипения. Снимите пену.",
+      "Добавьте измельчённые овощи и добавки ({sauce}). Варите 15 минут на небольшом огне.",
+      "Всыпьте короткие макароны и доварите по времени на упаковке. Проверьте готовность мяса."
+    ],
+    "water": 480
+  },
+  {
+    "id": "chili",
+    "base": { "wrap": 80 },
+    "proteins": { "bean": 160, "chick": 160 },
+    "vegetables": [
+      { "bell": 75, "onion": 35 },
+      { "corn": 85, "onion": 35 }
+    ],
+    "profiles": ["hot", "mex", "med", "smoke"],
+    "method": "stew",
+    "equipment": ["pan"],
+    "dishes": 1,
+    "active": 10,
+    "total": 20,
+    "photo": 13,
+    "title": "Лаваш {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нарежьте свежие овощи, обжарьте 5 минут в сковороде с маслом.",
+      "Слейте заливку из консервов. Добавьте их к овощам вместе с добавками ({sauce}) и {water} мл воды.",
+      "Тушите 10 минут, слегка разомните бобовые и подавайте с лавашом."
+    ],
+    "water": 90,
+    "names": {
+      "hot": "Чили {with} и лавашом",
+      "mex": "Чили {with} и лавашом",
+      "med": "Рагу {with} и томатами",
+      "smoke": "Лаваш {with} и паприкой"
+    }
+  },
+  {
+    "id": "wrap",
+    "base": { "wrap": 100 },
+    "proteins": { "chicken": 165, "mince": 150, "chick": 120 },
+    "vegetables": [
+      { "bell": 75, "cabbage": 60 },
+      { "carrot": 60, "cabbage": 80 }
+    ],
+    "profiles": ["mex", "smoke", "hot", "cheese", "home"],
+    "method": "fry",
+    "equipment": ["pan"],
+    "dishes": 1,
+    "active": 15,
+    "total": 24,
+    "photo": 14,
+    "title": "Лаваш {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нашинкуйте овощи и обжарьте в масле 5 минут.",
+      "Добавьте мясо мелкими кусочками или нут без заливки, затем добавки ({sauce}). Сыр, если есть, оставьте на конец. Обжаривайте начинку 10–12 минут до готовности.",
+      "Положите горячую начинку на лаваш, при наличии посыпьте сыром. Сверните рулетом. На завтра храните начинку отдельно от лаваша."
+    ],
+    "names": { "smoke": "Лаваш {with} и паприкой", "cheese": "Лаваш {with}, сыром и чили" }
+  },
+  {
+    "id": "barley",
+    "base": { "barley": 90 },
+    "proteins": { "chick": 120, "pea": 120, "thigh": 175 },
+    "vegetables": [{ "mushroom": 100, "onion": 30 }],
+    "profiles": ["home", "east", "smoke"],
+    "method": "multi",
+    "equipment": ["multi"],
+    "dishes": 1,
+    "active": 10,
+    "total": 43,
+    "photo": 15,
+    "title": "Перловка {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нарежьте лук и грибы, обжарьте на масле в режиме «Жарка» 5 минут.",
+      "Добавьте курицу кубиками или бобовые без заливки, затем добавки ({sauce}). Перемешайте.",
+      "Всыпьте перловку быстрого приготовления, влейте {water} мл воды и готовьте на режиме «Крупа» около 30 минут. Проверьте мягкость."
+    ],
+    "water": 230,
+    "names": { "east": "Перловка {with} и зирой", "smoke": "Перловка {with} и паприкой" }
+  },
+  {
+    "id": "fishPasta",
+    "base": { "pasta": 95 },
+    "proteins": { "tuna": 130 },
+    "vegetables": [{ "onion": 35, "bell": 75 }, { "zucchini": 120 }],
+    "profiles": ["med", "hot", "home", "cream"],
+    "method": "boil",
+    "equipment": ["pot"],
+    "dishes": 1,
+    "active": 10,
+    "total": 23,
+    "photo": 45,
+    "title": "Паста с тунцом",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Сварите пасту по инструкции. Сохраните немного отвара и слейте остальную воду. Переложите пасту в тарелку.",
+      "В той же кастрюле обжарьте на масле рубленые овощи 5 минут. Добавьте тунец без жидкости и добавки ({sauce}).",
+      "Вмешайте макароны и немного отвара. Сыр при наличии натрите. Прогревайте 3 минуты, помешивая."
+    ],
+    "names": { "med": "Паста с тунцом и томатами" }
+  },
+  {
+    "id": "wok",
+    "base": { "rice": 90 },
+    "proteins": { "chicken": 180, "thigh": 180 },
+    "vegetables": [
+      { "bell": 100, "onion": 30 },
+      { "zucchini": 100, "carrot": 60 }
+    ],
+    "profiles": ["asia", "sour", "hot"],
+    "method": "fry",
+    "equipment": ["pot", "pan"],
+    "dishes": 2,
+    "active": 16,
+    "total": 29,
+    "photo": 46,
+    "title": "Рис с курицей",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Промойте рис, добавьте {water} мл воды и варите под крышкой около 18 минут.",
+      "Отдельно нарежьте курицу тонкими полосками и обжарьте на масле 8 минут. Добавьте нарезанные овощи и жарьте ещё 5 минут.",
+      "Добавьте {sauce} и ложку воды. Прогрейте 3 минуты и выложите курицу на рис."
+    ],
+    "water": 180,
+    "names": {
+      "asia": "Курица с рисом по-азиатски",
+      "hot": "Острая курица с рисом",
+      "sour": "Кисло-сладкая курица с рисом"
+    }
+  },
+  {
+    "id": "multiSoup",
+    "base": { "potato": 170 },
+    "proteins": { "lentil": 90 },
+    "vegetables": [
+      { "carrot": 60, "onion": 30 },
+      { "cabbage": 80, "carrot": 60 }
+    ],
+    "profiles": ["hot", "home", "med", "india", "smoke"],
+    "method": "multi",
+    "equipment": ["multi"],
+    "dishes": 1,
+    "active": 8,
+    "total": 39,
+    "photo": 8,
+    "title": "Суп с чечевицей",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Промойте чечевицу, овощи нарежьте мелкими кубиками.",
+      "Налейте в чашу масло. Обжарьте овощи, кроме картофеля, на режиме «Жарка» 4 минуты.",
+      "Положите картофель, чечевицу и добавки ({sauce}), влейте {water} мл воды. Готовьте в режиме «Суп» около 30 минут до мягкости овощей."
+    ],
+    "water": 380,
+    "names": {
+      "india": "Суп с чечевицей и карри",
+      "smoke": "Суп с чечевицей и паприкой",
+      "med": "Суп с чечевицей и томатами"
+    }
+  },
+  {
+    "id": "multiRice",
+    "base": { "rice": 90 },
+    "proteins": { "bean": 120, "pea": 120 },
+    "vegetables": [
+      { "corn": 85, "bell": 75 },
+      { "onion": 35, "carrot": 80 }
+    ],
+    "profiles": ["mex", "home", "hot", "smoke"],
+    "method": "multi",
+    "equipment": ["multi"],
+    "dishes": 1,
+    "active": 9,
+    "total": 35,
+    "photo": 4,
+    "title": "Рис {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Промойте рис. Нарежьте свежие овощи и обжарьте на масле в режиме «Жарка» 4 минуты.",
+      "Добавьте рис и добавки ({sauce}), влейте {water} мл воды. Готовьте на режиме «Крупа» около 25 минут.",
+      "За 5 минут до конца добавьте консервы без заливки, перемешайте. Проверьте готовность крупы."
+    ],
+    "water": 175,
+    "names": { "smoke": "Рис {with} и паприкой" }
+  },
+  {
+    "id": "curdRoll",
+    "base": { "wrap": 100 },
+    "proteins": { "curd": 180 },
+    "vegetables": [{ "bell": 70 }, { "zucchini": 90 }],
+    "profiles": ["cheese", "home", "med"],
+    "method": "bake",
+    "equipment": ["oven"],
+    "dishes": 1,
+    "active": 10,
+    "total": 29,
+    "photo": 14,
+    "title": "Лаваш с творогом",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Разогрейте духовку до 190 °C. Нарежьте овощи мелкими кубиками, слейте лишний сок.",
+      "Смешайте с творогом и добавками ({sauce}). Сыр при наличии натрите. Заверните начинку в лаваш, смажьте маслом.",
+      "Запекайте на противне около 18 минут до хрустящей корочки."
+    ],
+    "names": { "med": "Лаваш с творогом и томатами", "cheese": "Лаваш с творогом, сыром и чили" }
+  },
+  {
+    "id": "skillet",
+    "base": { "rice": 90 },
+    "proteins": { "chicken": 180, "thigh": 180 },
+    "vegetables": [
+      { "carrot": 70, "onion": 30 },
+      { "bell": 75, "onion": 40 }
+    ],
+    "profiles": ["east", "home", "smoke", "hot"],
+    "method": "stew",
+    "equipment": ["pan"],
+    "dishes": 1,
+    "active": 12,
+    "total": 38,
+    "photo": 0,
+    "title": "Рис с курицей",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Промойте рис. Нарежьте овощи, на отдельной доске нарежьте курицу кубиками по 2 см.",
+      "На масле в глубокой сковороде обжарьте мясо и овощи 8 минут. Добавьте {sauce}.",
+      "Засыпьте рис и влейте {water} мл воды. Готовьте на слабом огне под крышкой около 24 минут, до мягкости риса и готовности курицы."
+    ],
+    "water": 190,
+    "names": { "east": "Плов на сковороде", "smoke": "Рис с курицей и паприкой" }
+  },
+  {
+    "id": "panCous",
+    "base": { "cous": 85 },
+    "proteins": { "tuna": 130, "chick": 120, "bean": 120 },
+    "vegetables": [{ "bell": 75, "onion": 35 }],
+    "profiles": ["home", "hot", "med", "smoke"],
+    "method": "stew",
+    "equipment": ["pan"],
+    "dishes": 1,
+    "active": 9,
+    "total": 18,
+    "photo": 6,
+    "title": "Кускус {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Измельчите свежие овощи, обжарьте на масле 5 минут.",
+      "Слейте заливку консервов, добавьте содержимое банки к овощам. Добавьте {sauce}, влейте {water} мл воды и доведите до кипения.",
+      "Всыпьте кускус, снимите с огня и накройте. Дайте постоять 5 минут, разрыхлите вилкой."
+    ],
+    "water": 105,
+    "names": { "med": "Кускус {with} и томатами", "smoke": "Кускус {with} и паприкой" }
+  },
+  {
+    "id": "bakedRice",
+    "base": { "rice": 90 },
+    "proteins": { "bean": 120, "chick": 120 },
+    "vegetables": [
+      { "carrot": 60, "bell": 75 },
+      { "corn": 85, "onion": 35 }
+    ],
+    "profiles": ["mex", "home", "med", "hot", "smoke"],
+    "method": "bake",
+    "equipment": ["oven"],
+    "dishes": 1,
+    "active": 10,
+    "total": 49,
+    "photo": 4,
+    "title": "Рис {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "rice",
+    "steps": [
+      "Разогрейте духовку до 200 °C. Нарежьте свежие овощи мелкими кубиками, слейте рассол из консервов.",
+      "В смазанную глубокую форму положите промытый рис, овощи, бобовые и добавки ({sauce}). Влейте {water} мл кипятка и плотно накройте крышкой.",
+      "Запекайте около 35 минут до мягкости риса. При необходимости подлейте горячей воды."
+    ],
+    "water": 210,
+    "names": { "med": "Рис {with} и томатами", "smoke": "Рис {with} и паприкой" }
+  },
+  {
+    "id": "bakedBulgur",
+    "base": { "bulgur": 85 },
+    "proteins": { "chick": 120, "pea": 120, "bean": 120 },
+    "vegetables": [
+      { "carrot": 60, "bell": 75 },
+      { "zucchini": 110, "onion": 35 }
+    ],
+    "profiles": ["home", "med", "hot", "india", "smoke"],
+    "method": "bake",
+    "equipment": ["oven"],
+    "dishes": 1,
+    "active": 9,
+    "total": 42,
+    "photo": 5,
+    "title": "Булгур {with}",
+    "required": ["base", "protein", "vegetables", "profile"],
+    "servings": 1,
+    "extras": { "oil": 8 },
+    "storage": "standard",
+    "steps": [
+      "Нагрейте духовку до 200 °C. Натрите морковь при наличии, остальные овощи нарежьте мелко.",
+      "В глубокой форме соедините овощи, масло, булгур и бобовые без заливки. Добавьте {sauce}. Залейте {water} мл кипятка и накройте крышкой.",
+      "Готовьте в духовке около 30 минут. Проверьте мягкость крупы, перемешайте и дайте постоять под крышкой."
+    ],
+    "water": 195,
+    "names": {
+      "med": "Булгур {with} и томатами",
+      "india": "Булгур {with} и карри",
+      "smoke": "Булгур {with} и паприкой"
+    }
+  }
+]

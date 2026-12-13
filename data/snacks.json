@@ -1,0 +1,211 @@
+[
+  {
+    "id": "nuts",
+    "name": "Яблоко с орехами",
+    "photo": 32,
+    "ingredients": { "apple": 1, "walnut": 25 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Удалите сердцевину яблока, нарежьте дольками. Подайте с орехами."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "fruit",
+    "name": "Банан и мандарин",
+    "photo": 33,
+    "ingredients": { "banana": 1, "orange": 1 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Очистите фрукты и разделите мандарин на дольки."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "sandwich",
+    "name": "Бутерброд с сыром и огурцом",
+    "photo": 34,
+    "ingredients": { "bread": 65, "cheese": 30, "cucumber": 60 },
+    "total": 3,
+    "active": 3,
+    "steps": ["Выложите на хлеб сыр и ломтики огурца."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "slaw",
+    "name": "Салат из капусты и моркови",
+    "photo": 35,
+    "ingredients": { "cabbage": 120, "carrot": 60, "oil": 5 },
+    "total": 5,
+    "active": 5,
+    "steps": ["Тонко нашинкуйте капусту, слегка помните. Смешайте с тёртой морковью и маслом."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "kefirSnack",
+    "name": "Кефир с хлебцами",
+    "photo": 36,
+    "ingredients": { "kefir": 225, "crisp": 40 },
+    "total": 1,
+    "active": 1,
+    "steps": ["Налейте кефир в стакан и подайте с хлебцами."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "roll",
+    "name": "Рулет с творогом",
+    "photo": 37,
+    "ingredients": { "wrap": 65, "curd": 90, "cucumber": 65 },
+    "total": 4,
+    "active": 4,
+    "steps": ["На лаваш выложите творог и огурец соломкой. Сверните рулетом."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "pearSnack",
+    "name": "Груша с грецкими орехами",
+    "photo": 38,
+    "ingredients": { "pear": 1, "walnut": 25 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Нарежьте грушу дольками без сердцевины, добавьте орехи."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "dip",
+    "name": "Хумус с морковью",
+    "photo": 39,
+    "ingredients": { "hummus": 75, "carrot": 100 },
+    "total": 3,
+    "active": 3,
+    "steps": ["Очистите морковь, нарежьте брусочками и подайте с хумусом."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "appleSnack",
+    "name": "Йогурт с яблоком",
+    "photo": 40,
+    "ingredients": { "yogurt": 150, "apple": 1 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Нарежьте яблоко без сердцевины, добавьте в йогурт."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "salad",
+    "name": "Фруктовый салат",
+    "photo": 41,
+    "ingredients": { "pear": 1, "apple": 1, "banana": 1 },
+    "total": 4,
+    "active": 4,
+    "steps": ["Очистите банан, удалите сердцевины. Нарежьте фрукты кубиками и перемешайте."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "beanSnack",
+    "name": "Салат с фасолью и кукурузой",
+    "photo": 42,
+    "ingredients": { "bean": 100, "corn": 80, "bell": 75 },
+    "total": 4,
+    "active": 4,
+    "steps": ["Слейте заливку, порежьте перец кубиками и смешайте с фасолью и кукурузой."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "peanuts",
+    "name": "Банан с арахисовой пастой",
+    "photo": 43,
+    "ingredients": { "banana": 1, "crisp": 35, "spread": 25 },
+    "total": 3,
+    "active": 3,
+    "steps": ["Намажьте хлебцы арахисовой пастой и выложите кружочки банана."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "saladVeg",
+    "name": "Огурцы и томаты",
+    "photo": 31,
+    "ingredients": { "tomato": 120, "cucumber": 100, "oil": 5 },
+    "total": 4,
+    "active": 4,
+    "steps": ["Нарежьте огурцы и томаты, перемешайте и заправьте маслом."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "curdSnack",
+    "name": "Творог с огурцом",
+    "photo": 47,
+    "ingredients": { "curd": 180, "cucumber": 75 },
+    "total": 3,
+    "active": 3,
+    "steps": ["Натрите огурец, отожмите лишнюю жидкость и смешайте с творогом."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "applePeanut",
+    "name": "Яблоко с арахисом",
+    "photo": 32,
+    "ingredients": { "apple": 1, "peanut": 25 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Удалите сердцевину яблока. Нарежьте и подайте с арахисом."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "seedApple",
+    "name": "Яблоко с семечками",
+    "photo": 32,
+    "ingredients": { "apple": 1, "seeds": 25 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Удалите сердцевину яблока, нарежьте дольками. Подайте с семечками."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "fruitPear",
+    "name": "Груша и мандарин",
+    "photo": 41,
+    "ingredients": { "pear": 1, "orange": 1 },
+    "total": 2,
+    "active": 2,
+    "steps": ["Удалите сердцевину груши. Нарежьте её и добавьте дольки очищенного мандарина."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "cornSalad",
+    "name": "Капуста с кукурузой",
+    "photo": 35,
+    "ingredients": { "cabbage": 120, "corn": 85, "oil": 5 },
+    "total": 5,
+    "active": 5,
+    "steps": ["Мелко нашинкуйте капусту, разомните руками. Вмешайте кукурузу без заливки и масло."],
+    "equipment": [],
+    "heat": 0
+  },
+  {
+    "id": "chickDip",
+    "name": "Нут с морковью",
+    "photo": 39,
+    "ingredients": { "chick": 120, "carrot": 90, "oil": 6 },
+    "total": 5,
+    "active": 5,
+    "steps": ["Слейте заливку. Разомните нут с маслом вилкой. Подайте с очищенными морковными палочками."],
+    "equipment": [],
+    "heat": 0
+  }
+]
